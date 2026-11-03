@@ -258,19 +258,6 @@
       "quests": []
     }
   },
-  "Daddy's Home": {
-    "isMiniquest": true,
-    "name": "Daddy's Home",
-    "title": "Daddy's_Home",
-    "difficulty": "Novice",
-    "length": "Short",
-    "members": true,
-    "url": "https://oldschool.runescape.wiki//w/Daddy%27s_Home",
-    "requirements": {
-      "skills": [],
-      "quests": []
-    }
-  },
   "The Frozen Door": {
     "isMiniquest": true,
     "name": "The Frozen Door",
@@ -388,6 +375,50 @@
       "quests": [
         {
           "name": "Children of the Sun"
+        }
+      ]
+    }
+  },
+  "The Fractured Archive": {
+    "isMiniquest": true,
+    "name": "The Fractured Archive",
+    "title": "The_Fractured_Archive",
+    "difficulty": "Grandmaster",
+    "length": "Medium",
+    "members": true,
+    "url": "https://oldschool.runescape.wiki//w/The_Fractured_Archive_(miniquest)",
+    "requirements": {
+      "skills": [],
+      "quests": [
+        {
+          "name": "Defender of Varrock"
+        },
+        {
+          "name": "The Path of Glouphrie"
+        },
+        {
+          "name": "Fight Arena"
+        },
+        {
+          "name": "Dream Mentor"
+        },
+        {
+          "name": "The Hand in the Sand"
+        },
+        {
+          "name": "Wanted!"
+        },
+        {
+          "name": "Temple of the Eye"
+        },
+        {
+          "name": "Tears of Guthix"
+        },
+        {
+          "name": "Nature Spirit"
+        },
+        {
+          "name": "A Tail of Two Cats"
         }
       ]
     }

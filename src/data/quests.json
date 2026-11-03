@@ -1,4 +1,19 @@
 {
+  "Mudfoot's Big Adventure": {
+    "isMiniquest": false,
+    "id": 185,
+    "name": "Mudfoot's Big Adventure",
+    "title": "Mudfoot's_Big_Adventure",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "qp": 1,
+    "members": false,
+    "url": "https://oldschool.runescape.wiki/w/Mudfoot%27s_Big_Adventure",
+    "requirements": {
+      "skills": [],
+      "quests": []
+    }
+  },
   "The Ides of Milk": {
     "isMiniquest": false,
     "id": 178,
@@ -4578,6 +4593,21 @@
       ]
     }
   },
+  "Daddy's Home": {
+    "isMiniquest": false,
+    "id": 184,
+    "name": "Daddy's Home",
+    "title": "Daddy's_Home",
+    "difficulty": "Novice",
+    "length": "Short",
+    "qp": 1,
+    "members": true,
+    "url": "https://oldschool.runescape.wiki/w/Daddy%27s_Home",
+    "requirements": {
+      "skills": [],
+      "quests": []
+    }
+  },
   "A Porcine of Interest": {
     "isMiniquest": false,
     "id": 146,
@@ -5511,6 +5541,30 @@
         {
           "name": "Fishing",
           "target": 30
+        }
+      ],
+      "quests": []
+    }
+  },
+  "The Writing's on the Wall": {
+    "isMiniquest": false,
+    "id": 186,
+    "name": "The Writing's on the Wall",
+    "title": "The_Writing's_on_the_Wall",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "qp": 1,
+    "members": true,
+    "url": "https://oldschool.runescape.wiki/w/The_Writing%27s_on_the_Wall",
+    "requirements": {
+      "skills": [
+        {
+          "name": "Agility",
+          "target": 22
+        },
+        {
+          "name": "Thieving",
+          "target": 20
         }
       ],
       "quests": []

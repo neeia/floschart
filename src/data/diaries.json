@@ -1753,7 +1753,7 @@
             "name": "Teleport to Waterbirth Island."
           },
           {
-            "name": "Obtain the Blast Furnace Foremans permission to use the Blast Furnace for free.",
+            "name": "Obtain the Blast Furnace Foreman's permission to use the Blast Furnace for free.",
             "notes": "With the requirements, talk to him and use the following dialogue options ( 1•3•1)…1What?3Can I use the furnace to smelt ore?1I have level 60!. Selecting the wrong choices may require you to pay him, in which case you can hop to another world to try again."
           },
           {
@@ -2951,7 +2951,8 @@
             "name": "Mine some Iron at the Mount Karuulm mine."
           },
           {
-            "name": "Kill a Sandcrab."
+            "name": "Kill a Sandcrab.",
+            "notes": "Killing a sand crab in Varlamore will not complete this task."
           },
           {
             "name": "Hand in a book at the Arceuus Library."
@@ -3654,7 +3655,7 @@
           },
           {
             "name": "Collect at least 100 Tears of Guthix in one visit.",
-            "notes": "This minigame can only be tried once a week, so be aware. Each quest point increases the time you can spend collecting tears by one game tick. It's recommended to have at least 150 quest points before trying this task. See the Tears of Guthix (minigame) page for other strategies you can use to maximize points."
+            "notes": "This minigame can only be tried once a week, so be aware. Each quest point increases the time you can spend collecting tears by one game tick. It's recommended to have at least 150 quest points before trying this task. See the Tears of Guthix (minigame) page for other strategies you can use to maximise points."
           },
           {
             "name": "Take the train from Dorgesh-Kaan to Keldagrim."
@@ -3912,7 +3913,7 @@
             },
             {
               "name": "Quest points",
-              "target": 343
+              "target": 346
             },
             {
               "name": "Total level",
@@ -4034,7 +4035,7 @@
           },
           {
             "name": "Travel to Dragontooth Isle.",
-            "notes": "This task is automatically completed during Ghost Ahoy."
+            "notes": "This task is automatically completed during Ghosts Ahoy."
           },
           {
             "name": "Kill a Terror Dog."
@@ -4165,7 +4166,7 @@
           },
           {
             "name": "Complete a temple trek with a hard companion.",
-            "notes": "Completion of Darkness of Hallowvale unlocks the reverse route. It's not necessary to complete any events for this task. In Deadman Mode, the task is instead \"Speak to a hard companion about completing a Temple Trek.\""
+            "notes": "Completion of Darkness of Hallowvale unlocks the reverse route. It's not necessary to complete any events for this task."
           },
           {
             "name": "Kill a Cave Horror."
@@ -4998,11 +4999,12 @@
       "Easy": {
         "tasks": [
           {
-            "name": "Catch a Copper Longtail."
+            "name": "Catch a Copper Longtail.",
+            "notes": "Must be caught in the Piscatoris Hunter area"
           },
           {
             "name": "Complete a novice game of Pest Control.",
-            "notes": "You must've earnt commendation points for this task to count as completed. In Deadman Mode, the task is instead \"Attempt to board the novice Pest Control lander with at least 40 combat.\""
+            "notes": "You must've earnt commendation points for this task to count as completed. This is also true in Deadman Mode, despite the task reading \"Attempt to board the novice Pest Control lander with at least 40 combat.\""
           },
           {
             "name": "Mine some Iron Ore near Piscatoris.",
@@ -5100,7 +5102,7 @@
           },
           {
             "name": "Complete an intermediate game of Pest Control.",
-            "notes": "You must've earnt commendation points for this task to count as completed. In Deadman Mode, the task is instead \"Attempt to board the intermediate Pest Control lander with at least 70 combat.\""
+            "notes": "You must've earnt commendation points for this task to count as completed. This is also true in Deadman Mode, despite the task reading \"Attempt to board the intermediate Pest Control lander with at least 70 combat.\""
           },
           {
             "name": "Travel to the Feldip Hills by Gnome Glider."
@@ -5215,11 +5217,11 @@
           },
           {
             "name": "Catch and cook a Monkfish in Piscatoris.",
-            "notes": "Monkfish is caught in the Piscatoris Fishing Colony."
+            "notes": "Monkfish are caught in the Piscatoris Fishing Colony."
           },
           {
             "name": "Complete a Veteran game of Pest Control.",
-            "notes": "You must've earnt commendation points for this task to count as completed. In Deadman Mode, the task is instead \"Attempt to board the veteran Pest Control lander with at least 100 combat.\""
+            "notes": "You must've earnt commendation points for this task to count as completed. This is also true in Deadman Mode, despite the task reading \"Attempt to board the veteran Pest Control lander with at least 100 combat.\""
           },
           {
             "name": "Catch a Dashing Kebbit.",
@@ -5247,8 +5249,7 @@
             "name": "Build an Isafdar painting in your POH Quest hall."
           },
           {
-            "name": "Kill Zulrah.",
-            "notes": "In Deadman Mode, the task is listed as \"Attempt to visit Zulrah.\", but doing so will not complete the task, and you must kill Zulrah like normal to complete it."
+            "name": "Kill Zulrah."
           },
           {
             "name": "Teleport to Ape Atoll."

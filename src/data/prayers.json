@@ -184,5 +184,11 @@
     "imgUrl": "https://oldschool.runescape.wiki/images/Augury.png",
     "name": "Augury",
     "url": "https://oldschool.runescape.wiki/w/Augury"
+  },
+  "Zeal": {
+    "levelRequirement": 84,
+    "imgUrl": "https://oldschool.runescape.wiki/images/Zeal.png",
+    "name": "Zeal",
+    "url": "https://oldschool.runescape.wiki/w/Zeal"
   }
 }

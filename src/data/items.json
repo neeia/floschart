@@ -734,7 +734,7 @@
       "item": {
         "imgUrl": "https://oldschool.runescape.wiki/images/Torva_full_helm.png",
         "name": "Torva full helm",
-        "url": "/w/Torva_full_helm#Restored"
+        "url": "/w/Torva_full_helm_(Pete_Kayer%27s_Challenges)"
       }
     },
     "Twisted ancestral hat": {
@@ -1165,7 +1165,7 @@
       "item": {
         "imgUrl": "https://oldschool.runescape.wiki/images/Fighter_torso.png",
         "name": "Fighter torso",
-        "url": "/w/Fighter_torso#Normal"
+        "url": "/w/Fighter_torso_(Pete_Kayer%27s_Challenges)"
       }
     },
     "Granite body": {
@@ -1698,6 +1698,28 @@
         "url": "/w/Guthix_max_cape"
       }
     },
+    "Imbued ancient cape": {
+      "category": [
+        "Equipment",
+        "cape"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Imbued_ancient_cape_%28Deadman%29.png",
+        "name": "Imbued ancient cape",
+        "url": "/w/Imbued_ancient_cape_(Deadman)"
+      }
+    },
+    "Imbued ancient max cape": {
+      "category": [
+        "Equipment",
+        "cape"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Imbued_ancient_max_cape.png",
+        "name": "Imbued ancient max cape",
+        "url": "/w/Imbued_ancient_max_cape#Normal"
+      }
+    },
     "Imbued Guthix cape": {
       "category": [
         "Equipment",
@@ -2039,6 +2061,17 @@
         "imgUrl": "https://oldschool.runescape.wiki/images/Amulet_of_rancour.png",
         "name": "Amulet of rancour",
         "url": "/w/Amulet_of_rancour"
+      }
+    },
+    "Amulet of sight": {
+      "category": [
+        "Equipment",
+        "neck"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Amulet_of_sight.png",
+        "name": "Amulet of sight",
+        "url": "/w/Amulet_of_sight"
       }
     },
     "Amulet of strength": {
@@ -2947,6 +2980,17 @@
         "url": "/w/Odium_ward"
       }
     },
+    "Rondache": {
+      "category": [
+        "Equipment",
+        "shield"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Rondache.png",
+        "name": "Rondache",
+        "url": "/w/Rondache"
+      }
+    },
     "Spectral spirit shield": {
       "category": [
         "Equipment",
@@ -3323,17 +3367,6 @@
         "url": "/w/Blade_of_Saeldor_(c)"
       }
     },
-    "Blade of Saeldor (c)": {
-      "category": [
-        "Equipment",
-        "one-handed"
-      ],
-      "item": {
-        "imgUrl": "https://oldschool.runescape.wiki/images/Blade_of_Saeldor_%28c%29_%28Amlodd%29.png",
-        "name": "Blade of Saeldor (c)",
-        "url": "/w/Blade_of_Saeldor_(c)_(Amlodd)"
-      }
-    },
     "Blisterwood flail": {
       "category": [
         "Equipment",
@@ -3686,15 +3719,15 @@
         "url": "/w/Dragon_scimitar"
       }
     },
-    "Dragon sword": {
+    "Dragon shortsword": {
       "category": [
         "Equipment",
         "one-handed"
       ],
       "item": {
-        "imgUrl": "https://oldschool.runescape.wiki/images/Dragon_sword.png",
-        "name": "Dragon sword",
-        "url": "/w/Dragon_sword"
+        "imgUrl": "https://oldschool.runescape.wiki/images/Dragon_shortsword.png",
+        "name": "Dragon shortsword",
+        "url": "/w/Dragon_shortsword"
       }
     },
     "Dragon thrownaxe": {
@@ -4986,6 +5019,17 @@
         "url": "/w/Armadyl_godsword"
       }
     },
+    "Ascension crossbows": {
+      "category": [
+        "Equipment",
+        "two-handed"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Ascension_crossbows.png",
+        "name": "Ascension crossbows",
+        "url": "/w/Ascension_crossbows"
+      }
+    },
     "Bandos godsword": {
       "category": [
         "Equipment",
@@ -5448,6 +5492,17 @@
         "url": "/w/Noxious_halberd"
       }
     },
+    "Obligator": {
+      "category": [
+        "Equipment",
+        "two-handed"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Obligator.png",
+        "name": "Obligator",
+        "url": "/w/Obligator#Charged"
+      }
+    },
     "Rosewood blowpipe": {
       "category": [
         "Equipment",
@@ -5479,17 +5534,6 @@
         "imgUrl": "https://oldschool.runescape.wiki/images/Rune_halberd.png",
         "name": "Rune halberd",
         "url": "/w/Rune_halberd"
-      }
-    },
-    "Sanguine Scythe of Vitur": {
-      "category": [
-        "Equipment",
-        "two-handed"
-      ],
-      "item": {
-        "imgUrl": "https://oldschool.runescape.wiki/images/Sanguine_Scythe_of_Vitur.png",
-        "name": "Sanguine Scythe of Vitur",
-        "url": "/w/Sanguine_Scythe_of_Vitur#Charged"
       }
     },
     "Saradomin godsword": {
@@ -5732,6 +5776,17 @@
         "imgUrl": "https://oldschool.runescape.wiki/images/Zamorakian_spear.png",
         "name": "Zamorakian spear",
         "url": "/w/Zamorakian_spear"
+      }
+    },
+    "Zorya's tome": {
+      "category": [
+        "Equipment",
+        "two-handed"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Zorya%27s_tome_%28uncharged%29.png",
+        "name": "Zorya's tome",
+        "url": "/w/Zorya%27s_tome#Uncharged"
       }
     }
   },
@@ -7167,6 +7222,26 @@
         "url": "https://oldschool.runescape.wiki/w/Horn_of_Plenty"
       }
     },
+    "Fur pouch": {
+      "category": [
+        "Skilling Items"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Small_fur_pouch.png",
+        "name": "Fur pouch",
+        "url": "https://oldschool.runescape.wiki/w/Fur_pouch"
+      }
+    },
+    "Meat pouch": {
+      "category": [
+        "Skilling Items"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Small_meat_pouch.png",
+        "name": "Meat pouch",
+        "url": "https://oldschool.runescape.wiki/w/Meat_pouch"
+      }
+    },
     "Amulet of glory": {
       "category": [
         "Skilling Items"
@@ -7949,6 +8024,17 @@
         "name": "Sailors' amulet",
         "url": "https://oldschool.runescape.wiki/w/Sailors%27_amulet",
         "imgUrl": "https://oldschool.runescape.wiki/images/Sailors%27_amulet.png"
+      }
+    },
+    "Archivist's folio": {
+      "category": [
+        "Teleports",
+        "Other items"
+      ],
+      "item": {
+        "name": "Archivist's folio",
+        "url": "https://oldschool.runescape.wiki/w/Archivist%27s_folio",
+        "imgUrl": "https://oldschool.runescape.wiki/images/Archivist%27s_folio.png"
       }
     }
   },
@@ -13345,6 +13431,212 @@
         "imgUrl": "https://oldschool.runescape.wiki/images/Xeric%27s_champion.png",
         "name": "Xeric's champion",
         "url": "https://oldschool.runescape.wiki/w/Xeric%27s_champion"
+      }
+    }
+  },
+  "Collection / Raids / The Fractured Archive": {
+    "Orion": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Orion.png",
+        "name": "Orion",
+        "url": "https://oldschool.runescape.wiki/w/Orion"
+      }
+    },
+    "Obligator (uncharged)": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Obligator_%28uncharged%29.png",
+        "name": "Obligator (uncharged)",
+        "url": "https://oldschool.runescape.wiki/w/Obligator_(uncharged)"
+      }
+    },
+    "Ascension crossbows": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Ascension_crossbows.png",
+        "name": "Ascension crossbows",
+        "url": "https://oldschool.runescape.wiki/w/Ascension_crossbows"
+      }
+    },
+    "Zorya's tome (uncharged)": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Zorya%27s_tome_%28uncharged%29.png",
+        "name": "Zorya's tome (uncharged)",
+        "url": "https://oldschool.runescape.wiki/w/Zorya%27s_tome_(uncharged)"
+      }
+    },
+    "Rondache": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Rondache.png",
+        "name": "Rondache",
+        "url": "https://oldschool.runescape.wiki/w/Rondache"
+      }
+    },
+    "Horn of Bran": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Horn_of_Bran.png",
+        "name": "Horn of Bran",
+        "url": "https://oldschool.runescape.wiki/w/Horn_of_Bran"
+      }
+    },
+    "Fragment of whispering wind": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Fragment_of_whispering_wind.png",
+        "name": "Fragment of whispering wind",
+        "url": "https://oldschool.runescape.wiki/w/Fragment_of_whispering_wind"
+      }
+    },
+    "Fragment of burning fire": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Fragment_of_burning_fire.png",
+        "name": "Fragment of burning fire",
+        "url": "https://oldschool.runescape.wiki/w/Fragment_of_burning_fire"
+      }
+    },
+    "Fragment of deep water": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Fragment_of_deep_water.png",
+        "name": "Fragment of deep water",
+        "url": "https://oldschool.runescape.wiki/w/Fragment_of_deep_water"
+      }
+    },
+    "Fragment of living earth": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Fragment_of_living_earth.png",
+        "name": "Fragment of living earth",
+        "url": "https://oldschool.runescape.wiki/w/Fragment_of_living_earth"
+      }
+    },
+    "Ascension shards": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Ascension_shards.png",
+        "name": "Ascension shards",
+        "url": "https://oldschool.runescape.wiki/w/Ascension_shards"
+      }
+    },
+    "Archivist's folio (inert)": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Archivist%27s_folio_%28inert%29.png",
+        "name": "Archivist's folio (inert)",
+        "url": "https://oldschool.runescape.wiki/w/Archivist%27s_folio_(inert)"
+      }
+    },
+    "Living record (tier 1)": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Living_record_%28tier_1%29.png",
+        "name": "Living record (tier 1)",
+        "url": "https://oldschool.runescape.wiki/w/Living_record_(tier_1)"
+      }
+    },
+    "Living record (tier 2)": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Living_record_%28tier_2%29.png",
+        "name": "Living record (tier 2)",
+        "url": "https://oldschool.runescape.wiki/w/Living_record_(tier_2)"
+      }
+    },
+    "Living record (tier 3)": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Living_record_%28tier_3%29.png",
+        "name": "Living record (tier 3)",
+        "url": "https://oldschool.runescape.wiki/w/Living_record_(tier_3)"
+      }
+    },
+    "Living record (tier 4)": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Living_record_%28tier_4%29.png",
+        "name": "Living record (tier 4)",
+        "url": "https://oldschool.runescape.wiki/w/Living_record_(tier_4)"
+      }
+    },
+    "Living record (tier 5)": {
+      "category": [
+        "Collection Log",
+        "Raids",
+        "The Fractured Archive"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Living_record_%28tier_5%29.png",
+        "name": "Living record (tier 5)",
+        "url": "https://oldschool.runescape.wiki/w/Living_record_(tier_5)"
       }
     }
   },
@@ -26044,6 +26336,18 @@
         "name": "Aggy",
         "url": "https://oldschool.runescape.wiki/w/Aggy"
       }
+    },
+    "Orion": {
+      "category": [
+        "Collection Log",
+        "Other",
+        "All Pets"
+      ],
+      "item": {
+        "imgUrl": "https://oldschool.runescape.wiki/images/Orion.png",
+        "name": "Orion",
+        "url": "https://oldschool.runescape.wiki/w/Orion"
+      }
     }
   },
   "Collection / Other / Boat Paints": {
@@ -29697,16 +30001,16 @@
         "url": "https://oldschool.runescape.wiki/w/Dragon_harpoon"
       }
     },
-    "Dragon sword": {
+    "Dragon shortsword": {
       "category": [
         "Collection Log",
         "Other",
         "Slayer"
       ],
       "item": {
-        "imgUrl": "https://oldschool.runescape.wiki/images/Dragon_sword.png",
-        "name": "Dragon sword",
-        "url": "https://oldschool.runescape.wiki/w/Dragon_sword"
+        "imgUrl": "https://oldschool.runescape.wiki/images/Dragon_shortsword.png",
+        "name": "Dragon shortsword",
+        "url": "https://oldschool.runescape.wiki/w/Dragon_shortsword"
       }
     },
     "Dragon knife": {
